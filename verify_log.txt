@@ -1,0 +1,2 @@
+CYCLONEDDS_HOME is C:\Users\gvint\Desktop\Eric GV\Projets\Go2 - path follow\1.0\cyclonedds\install 
+Module unitree_sdk2py imported successfully
